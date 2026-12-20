@@ -1,0 +1,6 @@
+{
+  "appId": "org.healthpedia.app",
+  "appName": "Healthpedia",
+  "webDir": "dist",
+  "android": { "allowMixedContent": false }
+}
